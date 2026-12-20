@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use(express.static(path.join(__dirname)));
 app.get("/", (req, res) => {
-    res.sendFile(path.join(__dirname, "pages", "index.html"));
+    res.redirect("/pages/index.html");
 });
 
 app.get("/api/reviews", (req, res) => {
