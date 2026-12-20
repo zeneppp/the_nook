@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nook | Kitaplık</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="brand">the nook</a>
+        <nav class="site-nav">
+            <a href="pages/index.html">Ana Sayfa</a>
+            <a href="pages/menu.html">Menümüz</a>
+            <a href="pages/kitaplik.html">Kitaplarımız</a>
+            <a href="pages/hakkimizda.html#hakkimizda">Hakkımızda</a>
+            <a href="pages/reviews.html">Yorumlar</a>
+        </nav>
+    </header>
+    <main>
+        <section class="library-section" id="kitaplik">
+    
+            <div class="section-heading">
+                <p>Kahvene eşlik edecek seçkiler</p>
+                <h2>Kitaplığımız</h2>
+            </div>
+            <div class="random-book-box">
+                <button id="randomBookBtn" class="btn">Bana Bir Kitap Öner</button>
+                <p id="randomBookResult" class="random-book-result"></p>
+            </div>
+            <div class="library-grid">
+                <div class="book-category">
+                    <h3>Klasikler</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Suç ve Ceza</h4>
+                                <p class="book-author">Fyodor Dostoyevski</p>
+                                <p class="book-desc">Yoksul bir hukuk öğrencisi olan Raskolnikov'un işlediği bir cinayet üzerinden
+                                    vicdan azabını, ahlaki sorgulamalarını ve
+                                    insan psikolojisinin karanlık yönlerini anlatan başyapıt.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>1984</h4>
+                                <p class="book-author">George Orwell</p>
+                                <p class="book-desc">Her şeyin "Büyük Birader" tarafından izlendiği totaliter bir gelecekte, özgür
+                                    düşünceyi ve gerçeği arayan Winston
+                                    Smith'in mücadelesini anlatan çarpıcı bir distopya.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Sefiller</h4>
+                                <p class="book-author">Victor Hugo</p>
+                                <p class="book-desc">Eski bir mahkûm olan Jean Valjean'ın hayatını değiştirme çabası üzerinden adalet, merhamet, yoksulluk ve toplumsal
+                                eşitsizliği epik bir dille anlatan dünya klasiği.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Gurur ve Önyargı</h4>
+                                <p class="book-author">Jane Austen</p>
+                                <p class="book-desc">Zeki ve bağımsız ruhlu Elizabeth Bennet ile mesafeli ama ilkeli Bay Darcy
+                                    arasındaki ilişkinin etrafında dönen, sınıf
+                                    farklarını ve toplumsal yargıları ince bir mizahla ele alan roman.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Küçük Prens</h4>
+                                <p class="book-author">Antoine de Saint-Exupéry</p>
+                                <p class="book-desc">Kendi küçük gezegeninden ayrılıp farklı dünyaları ziyaret eden bir çocuğun gözünden
+                                sevgi, dostluk ve büyümenin getirdiği yabancılaşmayı anlatan zamansız bir eser.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="book-category">
+                    <h3>Psikoloji</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Bir Psikiyatristin Gizli Defteri</h4>
+                                <p class="book-author">Gary Small & Gigi Vorgan</p>
+                                <p class="book-desc">Kıdemli bir psikiyatristin kariyeri boyunca karşılaştığı en sıra dışı ve insan zihninin
+                                    karmaşıklığını gözler önüne
+                                    seren gerçek hasta vakalarını akıcı bir dille anlattığı kitap.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>İnsan Olmak</h4>
+                                <p class="book-author">Engin Geçtan</p>
+                                <p class="book-desc">Bireyin kendisiyle, diğer insanlarla ve toplumla kurduğu ilişkileri; kaygı, korku,
+                                    özgürlük ve yabancılaşma gibi
+                                    kavramlar üzerinden sade bir dille inceleyen Türk psikoloji klasiği.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>İnsanın Anlama Arayışı</h4>
+                                <p class="book-author">Victor E. Frankl</p>
+                                <p class="book-desc">Toplama kamplarından sağ kurtulan psikiyatrist Viktor Frankl'ın, en ağır koşullarda
+                                    bile yaşama tutunmanın ve anlam
+                                    bulmanın insan psikolojisindeki yerini anlattığı başyapıt.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Kitleler Psikolojisi</h4>
+                                <p class="book-author">Gustave Le Bon</p>
+                                <p class="book-desc">Bireylerin bir kalabalığın veya topluluğun parçası olduğunda düşünce ve davranışlarının
+                                    nasıl değiştiğini inceleyen,
+                                    sosyal psikoloji alanının en bilinen klasik eserlerinden biri.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Düşünce ve Dil</h4>
+                                <p class="book-author">Lev Vygotsky</p>
+                                <p class="book-desc">İnsan zihninin, dil gelişiminin ve sosyal çevrenin düşünme biçimimizi nasıl
+                                    şekillendirdiğini inceleyen, gelişim ve
+                                    bilişsel psikolojinin temel eserlerinden biri.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="book-category">
+                    <h3>Roman</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Kürk Mantolu Madonna</h4>
+                                <p class="book-author">Sabahattin Ali</p>
+                                <p class="book-desc">İçe kapanık bir adam olan Raif Efendi'nin Berlin'de tanıştığı Maria Puder ile yaşadığı derin, hüzünlü ve unutulmaz aşk
+                                hikâyesini konu alan Türk edebiyatı başyapıtı.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Aylak Adam</h4>
+                                <p class="book-author">Yusuf Atılgan</p>
+                                <p class="book-desc">Büyük şehirde gerçek sevgiyi ve hayatın anlamını arayan, toplumsal kalıplara uyum sağlayamayan "C."nin yalnızlığını ve
+                                iç dünyasını anlatan modern Türk romanı.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Uçurtma Avcısı</h4>
+                                <p class="book-author">Khaled Hosseini</p>
+                                <p class="book-desc">Afganistan'ın Kabil şehrinde büyüyen iki çocukluk arkadaşı Emir ve Hasan'ın dostluk, ihanet ve yıllar sonra gelen
+                                kefaret öyküsünü anlatan etkileyici bir roman.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Yüzyıllık Yalnızlık</h4>
+                                <p class="book-author">Gabriel García Márquez</p>
+                                <p class="book-desc">Macondo adlı hayali kasabada Buendía ailesinin yedi kuşağını büyülü gerçekçilikle anlatan, aşk, kader ve yalnızlık
+                                temalı dünya edebiyatı klasiği.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Çavdar Tarlasında Çocuklar</h4>
+                                <p class="book-author">J. D. Salinger</p>
+                                <p class="book-desc">Okuldan atılan genç Holden Caulfield'ın New York'ta geçirdiği birkaç gün boyunca yetişkinlerin dünyasına duyduğu öfkeyi
+                                ve büyüme sancılarını içten bir dille anlattığı roman.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="book-category">
+                    <h3>Felsefe</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Ütopya</h4>
+                                <p class="book-author">Thomas More</p>
+                                <p class="book-desc">İdeal bir toplum düzenini, mülkiyet kavramını ve toplumsal adaleti kurgusal bir ada üzerinden sorgulayan, siyaset
+                                felsefesinin en temel eserlerinden biri.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Nietzsche Ağladığında</h4>
+                                <p class="book-author">Irvin D. Yalom </p>
+                                <p class="book-desc">Ünlü filozof Friedrich Nietzsche ile Viyanalı doktor Josef Breuer'in kurgusal karşılaşmasını konu alan; varoluş,
+                                özgürlük ve anlam arayışını psikoterapiyle harmanlayan felsefi roman.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Bir İdam Mahkumunun Son Günü</h4>
+                                <p class="book-author">Victor Hugo</p>
+                                <p class="book-desc">İdam cezası bekleyen bir mahkûmun son saatlerini ve iç dünyasını anlatarak ölüm cezası, adalet ve insan vicdanı üzerine
+                                güçlü bir etik sorgulama sunan eser.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Kendime Düşünceler</h4>
+                                <p class="book-author">Marcus Aurelius</p>
+                                <p class="book-desc">Roma İmparatoru Marcus Aurelius'un kendi kendine yazdığı notlardan oluşan; Stoacı felsefeyi, iç huzuru ve hayatın
+                                geçiciliğini sade ve zamansız bir dille ele alan başyapıt.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Sokrates'in Savunması</h4>
+                                <p class="book-author">Platon</p>
+                                <p class="book-desc">Sokrates'in Atina mahkemesinde kendisine yöneltilen suçlamalara karşı yaptığı tarihi savunmayı aktaran; doğruluk,
+                                sorgulama ve düşünce özgürlüğü üzerine klasik bir felsefe metni.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="book-category">
+                    <h3>Şiir</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Henüz Vakit Varken Gülüm</h4>
+                                <p class="book-author">Nazım Hikmet</p>
+                                <p class="book-desc">Umut, özlem, insan sevgisi ve yaşama sevincini yalın ama çok güçlü bir dille işleyen, Türk şiirinin en bilinen ve
+                                sevilen derlemelerinden biri.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Sevda Sözleri</h4>
+                                <p class="book-author">Cemal Süreyya</p>
+                                <p class="book-desc">Aşkı, gündelik hayatı ve incelikli duyguları kendine özgü bir imgelem ve lirik üslupla anlatan, İkinci Yeni akımının
+                                başyapıtı sayılan şiir kitabı.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Göğe Bakma Durağı</h4>
+                                <p class="book-author">Turgut Uyar</p>
+                                <p class="book-desc">Modern insanın şehirdeki yalnızlığını, aşkı ve zamanın geçiciliğini derin bir duyarlılıkla ele alan, okurken kahve
+                                eşliğinde durup düşündüren zamansız dizeler.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Çile</h4>
+                                <p class="book-author">Necip Fazıl Kısakürek</p>
+                                <p class="book-desc">İnsanın iç dünyası, varoluşsal sancıları, metafizik arayışları ve zaman kavramı üzerine kurulu, Türk edebiyatında derin
+                                iz bırakmış klasik şiir eseri.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Kötülük Çiçekleri</h4>
+                                <p class="book-author">Charles Baudelaire</p>
+                                <p class="book-desc">Modern şiirin temel taşlarından sayılan; güzellik, hüzün, şehir hayatı ve insan ruhunun çelişkilerini çarpıcı imgelerle
+                                aktaran dünya şiiri klasiği.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="book-category">
+                    <h3>Çocuk</h3>
+                    <div class="book-grid">
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Şeker Portakalı</h4>
+                                <p class="book-author">José Mauro de Vasconcelos</p>
+                                    <p class="book-desc">Küçük Zezé'nin hayal gücü, dostlukları ve erken büyümek zorunda kalışı üzerinden sevgi ve empatiyi anlatan, hem
+                                çocukların hem yetişkinlerin kalbine dokunan roman.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Charlie'nin Çikolata Fabrikası</h4>
+                                <p class="book-author">Roald Dahl</p>
+                                <p class="book-desc">Yoksul ama iyi kalpli Charlie Bucket'ın gizemli Willy Wonka'nın büyülü çikolata fabrikasını gezme şansı kazanmasıyla
+                                başlayan eğlenceli ve hayal gücü dolu macera.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Momo</h4>
+                                <p class="book-author">Michael Ende</p>
+                                <p class="book-desc">İnsanların zamanını çalan "Duman Adamlar"a karşı, dinleme yeteneğiyle herkesin sevgisini kazanan küçük Momo'nun
+                                mücadelesini anlatan masalsı bir eser.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Alice Harikalar Diyarında</h4>
+                                <p class="book-author">Lewis Carroll</p>
+                                <p class="book-desc">Beyaz bir tavşanın peşinden giderek mantık kurallarının tersine döndüğü tuhaf bir dünyaya düşen Alice'in merak ve
+                                sürprizlerle dolu yolculuğu.</p>
+                            </div>
+                        </article>
+                        <article class="book-card">
+                            <div class="book-info">
+                                <h4>Pal Sokağı Çocukları</h4>
+                                <p class="book-author">Ferenc Molnár</p>
+                                    <p class="book-desc">Oyun alanlarını korumak için mücadele eden bir grup çocuğun dayanışma, cesaret, dostluk ve fedakârlık dolu hikâyesini
+                                anlatan ölümsüz çocuk klasiği.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <a href="index.html" class="brand">the nook</a>
+            <p class="footer-slogan">Kahve hazır, sohbet serbest.</p>
+            <p class="footer-copy">© The Nook</p>
+        </footer>
+    </main>
+    <script src="js/kitaplik.js"></script>
+</body>
+</html>

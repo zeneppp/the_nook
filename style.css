@@ -1,0 +1,561 @@
+body {
+    background: #f4f1e8;
+    color: #30352f;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+.site-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    gap: 40px;
+}
+.site-nav a {
+    text-decoration: none;
+    color: #364038;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+.hero a,
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #364038;
+    color: #f4f1ea;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 16px;
+    transition: background-color 0.2s ease;
+}
+
+.hero a:hover,
+.btn:hover {
+    background-color: #262e28;
+}
+.site-nav {
+    display: flex;
+    gap: 28px;
+    margin:0 auto;
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #364038;
+    font-weight: 400;
+}
+
+.brand::before {
+    content: "n.";
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #364038;
+    color: #f4f1ea;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.site-nav a:hover {
+    color: #3f4e43;
+}
+
+.hero {
+    align-items: center;
+    display: grid;
+    gap: 40px;
+    grid-template-columns: 1fr 1fr;
+    min-height: 520px;
+    padding: 70px 10%;
+}
+
+.hero h1 {
+    color: #30352f;
+    font-family: Georgia, serif;
+    font-size: 64px;
+    line-height: 1;
+}
+
+.hero p {
+    color: #70786c;
+    font-size: 18px;
+}
+
+.hero-art img {
+    border-radius: 10px;
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.kafe-image-note {
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.hero-art {
+    position: relative;
+}
+
+.menu-section {
+    background: #ebe7dc;
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: #30352f;
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+.menu-items li {
+    align-items: center;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 0 auto 20px;
+    max-width: 600px;
+    text-align: left;
+}
+
+.menu-items li img {
+    height: 100px;
+    object-fit: cover;
+    width: 100px;
+}
+
+.menu-items li > div {
+    flex: 1;
+}
+
+.menu-column {
+    display: flex;
+    gap: 100px;
+    align-items: flex-start;
+}
+
+.menu-category {
+    flex: 1;
+}
+
+@media (max-width: 700px) {
+    .site-header,
+    .hero {
+        display: block;
+    }
+
+    .site-nav {
+        margin: 20px 0;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-art {
+        margin-top: 40px;
+    }
+
+    .menu-column {
+        flex-direction: column;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.menu-button{
+    text-align:center;
+}
+
+.library-section {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 24px;
+}
+
+.library-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.library-section .section-heading p {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7c7468;
+    margin-bottom: 8px;
+}
+
+.library-section .section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #2f3a34;
+    margin: 0;
+}
+
+.library-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.book-category {
+    background-color: #fbfaf7;
+    border: 1px solid #e5e0d8;
+    border-radius: 14px;
+    padding: 28px 24px;
+    box-shadow: 0 4px 16px rgba(47, 58, 52, 0.04);
+}
+
+.book-category h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #2f3a34;
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #d8d2c7;
+}
+
+.book-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.book-card {
+    padding: 14px 12px;
+    border-radius: 8px;
+    border-bottom: 1px solid #ece7de;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.book-card:last-child {
+    border-bottom: none;
+}
+
+.book-card:hover {
+    background-color: #f3efe6;
+    transform: translateX(4px);
+}
+
+.book-info h4 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    color: #2f3a34;
+    font-weight: 600;
+}
+
+.book-author {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-style: italic;
+    color: #7c6f5e;
+}
+
+.book-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #4a4a4a;
+}
+@media (max-width: 900px) {
+    .library-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 85px 10%;
+    flex-wrap: wrap;
+}
+.about-section .section-heading h2 {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+    opacity: 0.7;
+    color:#30352f;
+}
+.about-section .section-heading h3 {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0;
+}
+#hakkimizda {
+    background-color: #364038;
+    color: #f4f1ea;
+}
+#hakkimizda h2{
+    color:#f4f1ea;
+}
+
+.about {
+    max-width: 420px;
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+    color: #d6dcd5;
+}
+#ziyaret {
+    background-color: #f8f5ee;
+    color: #2f3a34;
+    align-items: flex-end;
+}
+
+#ziyaret .section-heading h3 {
+    font-size: 38px;
+}
+
+.contact-list {
+    display: flex;
+    gap: 44px;
+    flex-wrap: wrap;
+}
+
+.contact-list h3 {
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #7c7468;
+    margin: 0 0 6px;
+}
+
+.contact-list p {
+    margin: 0;
+    font-size: 15px;
+    color: #2f3a34;
+}
+.reviews-section {
+    max-width: 1100px;
+    margin: 75px auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.reviews-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.reviews-section .section-heading p {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7c7468;
+    margin: 0 0 10px;
+}
+
+.reviews-section .section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: #2f3a34;
+    margin: 0;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.review-card {
+    background-color: #fbfaf7;
+    border: 1px solid #e5e0d8;
+    border-radius: 14px;
+    padding: 32px 26px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 16px rgba(47, 58, 52, 0.04);
+    transition: transform 0.2s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-4px);
+}
+
+.review-rating {
+    color: #b78d4a;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin: 0 0 16px;
+}
+
+.review-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #3f3f3f;
+    font-style: italic;
+    margin: 0 0 24px;
+    flex-grow: 1;
+}
+
+.review-author {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #2f3a34;
+    margin: 0 0 4px;
+}
+
+.review-role {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7c7468;
+    margin: 0;
+}
+
+@media (max-width: 750px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.review-card img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    margin: 0 0 16px;
+    border: 2px solid #e5e0d8;
+    box-shadow: 0 2px 8px rgba(47, 58, 52, 0.08);
+}
+.review-form-box {
+    max-width: 600px;
+    margin: 56px auto 0;
+    background-color: #fbfaf7;
+    border: 1px solid #e5e0d8;
+    border-radius: 14px;
+    padding: 32px;
+}
+
+.review-form-box h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #2f3a34;
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    padding: 12px 14px;
+    border: 1px solid #d8d2c7;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #fff;
+    color: #2f3a34;
+    outline: none;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #364038;
+}
+
+.review-form button {
+    align-self: flex-end;
+    padding: 12px 28px;
+    background-color: #364038;
+    color: #f4f1ea;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.review-form button:hover {
+    background-color: #262e28;
+}
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 8%;
+    margin-top: 80px;
+    background-color: #f8f5ee;
+    border-top: 1px solid #e5e0d8;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer-slogan {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    color: #7c7468;
+    margin: 0;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #7c7468;
+    margin: 0;
+}
+.review-card.guest-review {
+    align-self: start;
+    padding: 20px 22px;
+}
+
+.review-card.guest-review .review-rating {
+    margin-bottom: 10px;
+}
+
+.review-card.guest-review .review-text {
+    flex-grow: 0;
+    margin-bottom: 14px;
+}
+.random-book-box {
+    text-align: center;
+    margin: 24px auto 40px;
+}
+
+.random-book-result {
+    display: none;
+    max-width: 520px;
+    margin: 18px auto 0;
+    padding: 16px 22px;
+    background-color: #fbfaf7;
+    border: 1px solid #e5e0d8;
+    border-radius: 12px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #2f3a34;
+}
