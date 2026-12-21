@@ -9,15 +9,20 @@ const db = new sqlite3.Database(path.join(__dirname, "thenook.db"), (err) => {
     }
 });
 
-db.run(`
-    CREATE TABLE IF NOT EXISTS reviews (
+db.run(
+    `CREATE TABLE IF NOT EXISTS reviews (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         name TEXT NOT NULL,
         rating TEXT NOT NULL,
         text TEXT NOT NULL,
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP
-    )
-`);
+    )`,
+    (err) => {
+        if (err) {
+            console.error("Tablo oluşturma hatası:", err.message);
+        }
+    }
+);
 
 function getAllReviews(callback) {
     db.all(
