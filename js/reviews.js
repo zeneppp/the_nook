@@ -2,8 +2,6 @@ const reviewForm = document.getElementById("reviewForm");
 const reviewsGrid = document.getElementById("reviewsGrid");
 
 if (reviewForm && reviewsGrid) {
-    const savedReviews = JSON.parse(localStorage.getItem("theNookReviews")) || [];
-
     function createReviewCard(review) {
         const card = document.createElement("article");
         card.className = "review-card guest-review";
@@ -28,9 +26,12 @@ if (reviewForm && reviewsGrid) {
         reviewsGrid.appendChild(card);
     }
 
-    savedReviews.forEach(createReviewCard);
+    fetch("/api/reviews")
+        .then((res) => res.json())
+        .then((reviews) => reviews.forEach(createReviewCard))
+        .catch(() => console.error("Yorumlar yüklenemedi."));
 
-    reviewForm.addEventListener("submit", (e) => {
+    reviewForm.addEventListener("submit", async (e) => {
         e.preventDefault();
 
         const newReview = {
@@ -41,10 +42,21 @@ if (reviewForm && reviewsGrid) {
 
         if (!newReview.name || !newReview.rating || !newReview.text) return;
 
-        createReviewCard(newReview);
-        savedReviews.push(newReview);
-        localStorage.setItem("theNookReviews", JSON.stringify(savedReviews));
+        try {
+            const res = await fetch("/api/reviews", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(newReview)
+            });
 
-        reviewForm.reset();
+            if (res.ok) {
+                createReviewCard(await res.json());
+                reviewForm.reset();
+            } else {
+                alert("Yorum kaydedilemedi.");
+            }
+        } catch {
+            alert("Sunucuya ulaşılamadı.");
+        }
     });
 }
