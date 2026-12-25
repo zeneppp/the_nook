@@ -20,4 +20,8 @@ if (randomBookBtn && randomBookResult) {
         randomBookResult.textContent = `Bugünün önerisi: ${title} — ${author}`;
         randomBookResult.style.display = "block";
     });
+
+    if (new URLSearchParams(location.search).has("oner")) {
+        randomBookBtn.click();
+    }
 }
