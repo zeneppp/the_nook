@@ -675,7 +675,18 @@ html {
     color: #f4f1ea;
 }
 @media (min-width: 1000px) {
+    .reviews-section .reviews-grid {
+        flex-flow: column wrap;
+        align-content: flex-start;
+        height: 660px;
+    }
+
     .reviews-section .review-card {
-        flex-basis: calc((100% - 56px) / 3);
+        flex: 0 0 auto;
+        width: calc((100% - 56px) / 3);
+    }
+
+    .reviews-section .review-card:not(.guest-review) {
+        height: 100%;
     }
 }
