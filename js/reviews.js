@@ -139,6 +139,7 @@ if (reviewForm && reviewsGrid) {
                 tokens[saved.id] = saved.token;
                 saveTokens();
                 createReviewCard(saved);
+                reviewsGrid.scrollTo({ left: reviewsGrid.scrollWidth });
             }
             resetForm();
         } catch {
