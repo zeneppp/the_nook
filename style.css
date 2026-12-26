@@ -646,3 +646,36 @@ html {
         flex-basis: 100%;
     }
 }
+.reviews-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.reviews-container .reviews-grid {
+    flex: 1;
+    min-width: 0;
+}
+
+.reviews-container>button {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #d8d2c7;
+    border-radius: 50%;
+    background-color: #fbfaf7;
+    color: #364038;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.reviews-container>button:hover {
+    background-color: #364038;
+    color: #f4f1ea;
+}
+@media (min-width: 1000px) {
+    .reviews-section .review-card {
+        flex-basis: calc((100% - 56px) / 3);
+    }
+}

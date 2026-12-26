@@ -82,6 +82,22 @@
             
                 <button type="button" id="nextReview" aria-label="Sonraki yorumlar">›</button>
             </div>
+            <div class="review-form-box">
+                <h3>Sen de bir yorum yaz</h3>
+                <form class="review-form" id="reviewForm">
+                    <input type="text" id="reviewerName" placeholder="Adın" required>
+                    <select id="reviewerRating" required>
+                        <option value="">Puanın...</option>
+                        <option value="★★★★★">★★★★★ (5/5)</option>
+                        <option value="★★★★☆">★★★★☆ (4/5)</option>
+                        <option value="★★★☆☆">★★★☆☆ (3/5)</option>
+                        <option value="★★☆☆☆">★★☆☆☆ (2/5)</option>
+                        <option value="★☆☆☆☆">★☆☆☆☆ (1/5)</option>
+                    </select>
+                    <textarea id="reviewerText" rows="4" placeholder="The Nook hakkında ne düşünüyorsun?" required></textarea>
+                    <button type="submit">Yorumu Gönder</button>
+                </form>
+            </div>
         </section>
     </main>
     <footer class="site-footer">
